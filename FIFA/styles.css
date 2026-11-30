@@ -34,3 +34,84 @@ nav a{
     padding: 10px 20px;
     border-radius: 8px;
 }
+
+.contenedor-cartas{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.carta-jugador{
+    width: 650px;
+    height: 400px;
+    background-image: url('img/carta-toty1.png');
+    background-position: center;
+    background-size: 100% 100%;
+    text-decoration: none;
+    color: gold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+
+.cabecera-carta{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 45%;
+}
+
+.puntuacion-posicion{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 25px;
+    
+}
+
+.numero-media{
+    font-size: 28px;
+}
+
+.cabecera-carta img{
+    width: 190px;
+    margin-left: 10px;
+}
+
+.nombre-jugador{
+    margin-top: 8px;
+    margin-bottom: 8px;
+    font-size: 24px;
+    color: gold;
+}
+
+.caja-stats {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 160px;
+    color: gold;
+    font-size: 14px;
+}
+
+.caja-stats p{
+    margin: 3px;
+}
+
+.columna-izquierda{
+    color: gold;
+}
+
+.columna-derecha{
+    color: gold;
+}
+
+
+.carta-if {
+    background-image: url('img/carta-if1.png');
+}
