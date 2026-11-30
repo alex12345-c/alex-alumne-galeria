@@ -3,7 +3,6 @@ body{
     font-family: Arial, sans-serif;
     background-image: url('img/fondo-estadio.jpg');
     background-position: center;
-    height: 100vh;
 }
 
 header{
@@ -35,10 +34,11 @@ nav a{
     border-radius: 8px;
 }
 
-.contenedor-cartas{
+.contenedor-cartas {
     display: flex;
     flex-direction: row;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
     padding: 20px;
 }
@@ -50,7 +50,7 @@ nav a{
     background-position: center;
     background-size: 100% 100%;
     text-decoration: none;
-    color: gold;
+    color: white;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -87,7 +87,7 @@ nav a{
     margin-top: 8px;
     margin-bottom: 8px;
     font-size: 24px;
-    color: gold;
+    color: white;
 }
 
 .caja-stats {
@@ -95,7 +95,7 @@ nav a{
     flex-direction: row;
     justify-content: space-between;
     width: 160px;
-    color: gold;
+    color: white;
     font-size: 14px;
 }
 
@@ -104,14 +104,30 @@ nav a{
 }
 
 .columna-izquierda{
-    color: gold;
+    color: white;
 }
 
 .columna-derecha{
-    color: gold;
+    color: white;
 }
 
 
-.carta-if {
+.carta-if{
     background-image: url('img/carta-if1.png');
+    width: 400px;
+}
+
+.carta-cham1{
+    background-image: url('img/carta-cham1.png');
+    width: 300px;
+}
+
+.carta-potm-fr{
+    background-image: url('img/potm-fr1.png');
+    width: 290px;
+}
+
+.carta-icono {
+    background-image: url('img/icono1.png');
+    width: 310px;
 }
