@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('img/fondo-estadio.jpg');
+    background-position: center;
+    height: 100vh;
+}
+
+header{
+    padding: 30px;
+    text-align: center;
+}
+
+header h1{
+    color: white;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav li{
+    margin: 10px;
+}
+
+nav a{
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
