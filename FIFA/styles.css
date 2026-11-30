@@ -44,7 +44,7 @@ nav a{
 }
 
 .carta-jugador{
-    width: 650px;
+    width: 310px;
     height: 400px;
     background-image: url('img/carta-toty1.png');
     background-position: center;
@@ -127,7 +127,35 @@ nav a{
     width: 290px;
 }
 
-.carta-icono {
+.carta-icono{
     background-image: url('img/icono1.png');
+    width: 310px;
+    color: black;
+}
+
+
+.carta-europe{
+    background-image: url('img/europe1.png');
+    width: 310px;
+}
+
+.carta-toty{
+    width: 600px;
+    margin-left: -130px;
+    margin-right: -130px;
+}
+
+.carta-potm-pr{
+    background-image: url('img/potm-pr1.png');
+    width: 310px;
+}
+
+.carta-potm-esp{
+    background-image: url('img/potm-esp1.png');
+    width: 310px;
+}
+
+.carta-verde {
+    background-image: url('img/verde1.png');
     width: 310px;
 }
