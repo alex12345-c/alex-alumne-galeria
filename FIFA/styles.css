@@ -155,7 +155,18 @@ nav a{
     width: 310px;
 }
 
-.carta-verde {
+.carta-verde{
     background-image: url('img/verde1.png');
     width: 310px;
 }
+
+.carta-futtie{
+    background-image: url('img/futtie1.png');
+    width: 310px;
+}
+
+.carta-potm-it{
+    background-image: url('img/potm-it1.png');
+    width: 310px;
+}
+
